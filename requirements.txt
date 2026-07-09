@@ -1,0 +1,4 @@
+streamlit
+rouge-score
+jieba
+nltk
